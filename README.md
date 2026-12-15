@@ -5,15 +5,15 @@ Seis rivales con personalidad propia que te cantan versos mientras te sacan los 
 
 ## Descargar
 
-**[Bajá la última versión](https://github.com/sebapowa/TrucoPoWa/releases/latest)** (Windows 10 u 11, 64 bits).
+**[Bajá la última versión](https://github.com/sebapowa/TrucoPoWa/releases/latest/download/TrucoPoWaDeluxe.zip)** (Windows 10 u 11, 64 bits, 37 MB).
 
-1. Bajá los **dos** archivos: `TrucoPoWaDeluxe.exe` y `TrucoPoWaDeluxe.pck`.
-2. Ponelos **en la misma carpeta** y abrí el `.exe`. El juego no arranca si falta uno de los dos.
-3. La primera vez se instala solo y te deja un acceso directo en el escritorio. No hace falta instalar nada más.
+1. Bajá `TrucoPoWaDeluxe.zip` y hacé **Extraer todo**.
+2. Abrí `TrucoPoWaDeluxe.exe` de la carpeta que queda. No hace falta instalar nada.
+3. La primera vez se instala solo y te deja un acceso directo en el escritorio.
 
 **Actualizaciones:** cuando sale una versión nueva, el menú principal muestra el botón **ACTUALIZAR**: la baja y el
-juego se reinicia solo. Tus perfiles y tu partida guardada siguen andando. Casi siempre son un par de MB, porque solo
-baja lo que cambió. Si querés que te llegue un mail, tocá **Watch → Custom → Releases** arriba en esta página.
+juego se reinicia solo. Tus perfiles y tu partida guardada siguen andando. Son un par de MB: el juego pesa 1,2 MB y el motor, que es lo pesado,
+se baja una sola vez y no se vuelve a bajar nunca más. Si querés que te llegue un mail, tocá **Watch → Custom → Releases** arriba en esta página.
 
 > Windows puede mostrar un aviso de SmartScreen porque el juego no está firmado: tocá **Más información → Ejecutar de todos modos**.
 
