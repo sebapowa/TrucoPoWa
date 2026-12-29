@@ -7,7 +7,7 @@ Con flor, envido, real envido, falta envido, truco, retruco y vale cuatro.
 
 ### [⬇️ Bajar el juego](https://github.com/sebapowa/TrucoPoWa/releases/latest/download/TrucoPoWaDeluxe.zip)
 
-Gratis · Windows 10 u 11, 64 bits · 37 MB
+Gratis · Windows 10 u 11, 64 bits · 41 MB
 
 <img src="capturas/mesa.jpg" alt="La mesa de truco: tus tres cartas, el tanteador y El Verseador enfrente" width="100%">
 
@@ -28,7 +28,7 @@ Partida suelta o torneo, con flor o sin flor, a 30 o la corta, y el dorso que m�
 
 ## Descargar
 
-**[Bajá la última versión](https://github.com/sebapowa/TrucoPoWa/releases/latest/download/TrucoPoWaDeluxe.zip)** (Windows 10 u 11, 64 bits, 37 MB).
+**[Bajá la última versión](https://github.com/sebapowa/TrucoPoWa/releases/latest/download/TrucoPoWaDeluxe.zip)** (Windows 10 u 11, 64 bits, 41 MB).
 
 1. Bajá `TrucoPoWaDeluxe.zip` y hacé **Extraer todo**.
 2. Abrí `TrucoPoWaDeluxe.exe` de la carpeta que queda. No hace falta instalar nada.
