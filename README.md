@@ -1,7 +1,30 @@
+<div align="center">
+
 # Truco PoWa Deluxe
 
-**El truco argentino, vos contra la máquina.** Con flor, envido, real envido, falta envido, truco, retruco y vale cuatro.
-Seis rivales con personalidad propia que te cantan versos mientras te sacan los puntos.
+**El truco argentino, vos contra la máquina.**<br>
+Con flor, envido, real envido, falta envido, truco, retruco y vale cuatro.
+
+### [⬇️ Bajar el juego](https://github.com/sebapowa/TrucoPoWa/releases/latest/download/TrucoPoWaDeluxe.zip)
+
+Gratis · Windows 10 u 11, 64 bits · 37 MB
+
+<img src="capturas/mesa.jpg" alt="La mesa de truco: tus tres cartas, el tanteador y El Verseador enfrente" width="100%">
+
+</div>
+
+## Los seis rivales
+
+Cada uno con su personalidad, y te cantan versos mientras te sacan los puntos:
+**Don Cosme, El Tano, El Gallego, Mandinga, La Chola y El Verseador.**
+
+<img src="capturas/rivales.jpg" alt="Retratos de los seis rivales" width="100%">
+
+## El menú
+
+Partida suelta o torneo, con flor o sin flor, a 30 o la corta, y el dorso que más te guste.
+
+<img src="capturas/menu.jpg" alt="El menú, con los modos de juego y la escalera de rivales" width="100%">
 
 ## Descargar
 
